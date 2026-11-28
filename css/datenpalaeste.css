@@ -32,3 +32,4 @@
 .dp-intro .dp-fact-text{margin:.6rem 0 0;font-size:1.05rem;line-height:1.5;color:var(--bg)}
 .dp-intro .dp-fact-src{margin:.6rem 0 0;font-size:.8rem;line-height:1.5;color:var(--mist)}
 .dp-fact-src a{color:var(--accent-light)}
+.dp-intro .dp-fact-cmp{margin:.9rem 0 0;font-size:.9rem;line-height:1.55;color:var(--mist)}
