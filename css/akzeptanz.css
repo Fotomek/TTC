@@ -1,0 +1,33 @@
+/* Vorschau 10.12.2026: Abschnitt Standorte mit Zustimmung */
+.ak-preview{
+  margin:0;
+  padding:.45rem 1rem;
+  text-align:center;
+  font-size:.78rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--accent-light);
+  background:var(--night);
+  border-bottom:1px solid rgba(141,184,177,.28);
+}
+.ak-section{background:var(--night);color:var(--bg)}
+.ak-section .eyebrow{color:var(--accent-light)}
+.ak-grid{display:grid;gap:1.35rem}
+.ak-visual{margin:0;position:relative;border-radius:6px;overflow:hidden;background:#000}
+.ak-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.ak-ki{position:absolute;left:.6rem;bottom:.55rem;margin:0;font-size:.6875rem;letter-spacing:.04em;color:rgba(244,246,246,.9);text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.ak-copy h2{margin:0 0 .7rem;font-family:var(--serif);font-weight:300;font-size:clamp(1.85rem,6vw,3rem);line-height:1.08;letter-spacing:-.015em;color:var(--bg)}
+.ak-lead{margin:0 0 1.1rem;font-family:var(--serif);font-weight:300;font-size:1.125rem;line-height:1.45;color:var(--bg);max-width:36em}
+.ak-points{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.ak-points li{margin:0;padding:0 0 0 1rem;border-left:1px solid rgba(141,184,177,.7)}
+.ak-points strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.125rem;line-height:1.3;color:var(--bg)}
+.ak-points span{display:block;margin-top:.15rem;font-size:1rem;line-height:1.45;color:var(--mist)}
+.ak-films{display:grid;gap:1rem;margin-top:1.5rem}
+.ak-film{margin:0}
+.ak-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:6px}
+.ak-film figcaption{margin:.45rem 0 0;font-size:1rem;line-height:1.4;color:var(--mist)}
+.ak-film figcaption strong{display:block;font-weight:500;color:var(--bg)}
+@media (min-width:900px){
+  .ak-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.4rem;align-items:center}
+  .ak-films{grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
+}
