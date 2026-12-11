@@ -79,3 +79,9 @@
   items.forEach(function (el) { io.observe(el); });
   window.setTimeout(function () { items.forEach(function (el) { el.classList.add('is-visible'); }); }, 7000);
 })();
+
+/* Poster Hinweis des Gemeindefilms ausblenden, sobald der Film läuft */
+document.querySelectorAll('.ak-poster video').forEach(function(v){
+  var box=v.closest('.ak-poster');
+  v.addEventListener('play',function(){box.classList.add('is-playing');});
+});

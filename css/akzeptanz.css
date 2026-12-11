@@ -31,3 +31,9 @@
   .ak-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.4rem;align-items:center}
   .ak-films{grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
 }
+
+/* Hinweis auf dem Poster des Gemeindefilms, sichtbar vor dem Abspielen */
+.ak-poster{position:relative}
+.ak-poster-note{position:absolute;left:.5rem;top:.5rem;right:auto;max-width:calc(100% - 1rem);margin:0;padding:.32rem .55rem;border-radius:4px;background:rgba(14,28,29,.82);color:#F4F6F6;font-size:.75rem;line-height:1.3;letter-spacing:.01em;pointer-events:none;z-index:2}
+.ak-poster.is-playing .ak-poster-note{display:none}
+@media (min-width:900px){.ak-poster-note{font-size:.8125rem}}

@@ -366,3 +366,6 @@ mark.placeholder,.placeholder{background:none;border:0;color:var(--slate);paddin
 .hero .cta{display:inline-flex;align-items:center;font-size:.875rem;font-weight:500;letter-spacing:.08em;color:var(--bg);text-decoration:none;padding:.85rem 1.35rem;border:1px solid var(--accent-light);transition:background .5s var(--ease),border-color .5s var(--ease),color .5s var(--ease)}
 .hero .cta:hover,.hero .cta:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 @media (prefers-reduced-motion:reduce){.hero .cta{transition-duration:.01ms}}
+
+/* Lange Überschrift der Rechtsseiten auf schmalen Displays umbrechen */
+@media (max-width:480px){.page-head h1{font-size:2.3rem}}
