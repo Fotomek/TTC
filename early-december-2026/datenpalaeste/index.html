@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Die neuen Datenpaläste · Ella1 · TTC</title>
+<meta name="description" content="Designboards TTC: Ella1 im Bayerischen Wald und die Vision mehrerer Standorte. Fiktives Konzept.">
+<meta name="theme-color" content="#0E1C1D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--bg:#F4F6F6;--night:#0E1C1D;--accent-light:#8DB8B1;--accent-dark:#2F5753;--mist:#A9BBBB;--serif:'Newsreader',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--ease:cubic-bezier(.22,.61,.36,1);--gutter:clamp(1.25rem,5vw,3.5rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--bg);font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(3rem,8vw,6rem)}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;margin:0}
+.eyebrow{display:flex;align-items:center;gap:1rem;font-size:.72rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;margin-bottom:1.5rem}
+.eyebrow::before{content:"";width:2.5rem;height:1px;background:currentColor;opacity:.7}
+.link{display:inline-flex;gap:.7em;font-size:.875rem;font-weight:500;letter-spacing:.08em;text-decoration:none;border-bottom:1px solid rgba(141,184,177,.4);padding-bottom:.3em}
+.link::after{content:"→"}
+.brand{font-family:var(--serif);letter-spacing:.3em;font-size:1.4rem;color:var(--bg);text-decoration:none}
+.top{padding-top:1.5rem}
+/* Die neuen Datenpaläste – Designboards (26.11.2026) */
+.dp-section{background:var(--night);color:var(--bg)}
+.dp-section .eyebrow{color:var(--accent-light)}
+.dp-section h2{color:var(--bg)}
+.dp-intro{max-width:46rem;margin-bottom:clamp(2rem,4vw,3rem)}
+.dp-intro p{color:var(--mist);margin:.75rem 0 0}
+.dp-grid{list-style:none;margin:0;padding:0;display:grid;gap:clamp(1.25rem,3vw,2.25rem)}
+.dp-board{margin:0}
+.dp-board a{display:block;border-radius:6px;overflow:hidden;outline-offset:4px;background:#000}
+.dp-board img{display:block;width:100%;height:auto;aspect-ratio:16/9;transition:transform .8s var(--ease)}
+.dp-board a:hover img{transform:scale(1.015)}
+.dp-board figcaption{margin-top:.7rem;font-size:.9rem;line-height:1.45;color:var(--mist)}
+.dp-board figcaption strong{color:var(--bg);font-weight:500;margin-right:.4em}
+.dp-foot{margin-top:clamp(2rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center}
+.dp-foot .link{color:var(--accent-light)}
+.dp-note{font-size:.8rem;color:var(--mist)}
+.dp-lightbox{border:0;padding:0;margin:auto;max-width:100vw;max-height:100vh;width:100vw;height:100vh;background:rgba(6,12,12,.94)}
+.dp-lightbox::backdrop{background:rgba(6,12,12,.94)}
+.dp-lightbox img{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.dp-lightbox button{position:absolute;z-index:2;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(244,246,246,.4);background:rgba(14,28,29,.7);color:#F4F6F6;font-size:1.4rem;line-height:1;cursor:pointer}
+.dp-lightbox .dp-close{position:absolute;top:max(.75rem,env(safe-area-inset-top));right:.75rem;z-index:2;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid rgba(244,246,246,.4);background:rgba(14,28,29,.7);color:#F4F6F6;font-size:1.4rem;line-height:1;cursor:pointer}
+.dp-lightbox .dp-close{top:max(.75rem,env(safe-area-inset-top));right:.75rem}
+.dp-lightbox .dp-prev,.dp-lightbox .dp-next{top:50%;transform:translateY(-50%);font-size:1.8rem}
+.dp-lightbox .dp-prev{left:max(.75rem,env(safe-area-inset-left))}
+.dp-lightbox .dp-next{right:max(.75rem,env(safe-area-inset-right))}
+.dp-lightbox .dp-count{position:absolute;left:0;right:0;bottom:max(1rem,env(safe-area-inset-bottom));text-align:center;font-size:.8rem;letter-spacing:.2em;color:#A9BBBB}
+.dp-lightbox img{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+@media (hover:none){.dp-lightbox .dp-prev,.dp-lightbox .dp-next{top:auto;bottom:max(.6rem,env(safe-area-inset-bottom));transform:none}}
+</style>
+<script src="lightbox.js" defer></script>
+</head>
+<body>
+<header class="wrap top"><span class="brand">TTC</span></header>
+<main>
+<section class="section dp-section" id="datenpalaeste" aria-labelledby="dp-h">
+<div class="wrap">
+<div class="dp-intro">
+<span class="eyebrow">TTC · Marke und Kommunikation für Rechenzentren</span>
+<h2 id="dp-h">Die neuen Datenpaläste</h2>
+<p>Visionsentwurf: So denkt TTC Rechenzentren in Europa – nachhaltig, in der Landschaft verwurzelt und an jedem Standort wiedererkennbar. Das erste: Ella1 im Bayerischen Wald.</p>
+</div>
+<ul class="dp-grid">
+<li><figure class="dp-board">
+<a href="bilder/board-01-hero-1920.jpg" aria-label="Board 1 groß öffnen">
+<picture>
+<source type="image/webp" srcset="bilder/board-01-hero-960.webp 960w, bilder/board-01-hero-1920.webp 1920w" sizes="(min-width:1240px) 1130px, 92vw">
+<img src="bilder/board-01-hero-960.jpg" srcset="bilder/board-01-hero-960.jpg 960w, bilder/board-01-hero-1920.jpg 1920w" sizes="(min-width:1240px) 1130px, 92vw" width="1920" height="1080" alt="Designboard 1: Ella1, ein flaches, langgestrecktes Rechenzentrum mit Holzlamellenfassade, Gründach und amberfarbener Lichtfuge liegt wie ein gelandetes Raumschiff auf einer Wiese im Bayerischen Wald bei Sonnenuntergang, dazu der Claim „Wir bauen Marken für Rechenzentren.“" loading="lazy" decoding="async">
+</picture>
+</a>
+<figcaption><strong>Board 1 · Leitmotiv</strong>Ella1 · das Rechenzentrum im Bayerischen Wald</figcaption>
+</figure></li>
+<li><figure class="dp-board">
+<a href="bilder/board-02-standort-layout-1920.jpg" aria-label="Board 2 groß öffnen">
+<picture>
+<source type="image/webp" srcset="bilder/board-02-standort-layout-960.webp 960w, bilder/board-02-standort-layout-1920.webp 1920w" sizes="(min-width:1240px) 1130px, 92vw">
+<img src="bilder/board-02-standort-layout-960.jpg" srcset="bilder/board-02-standort-layout-960.jpg 960w, bilder/board-02-standort-layout-1920.jpg 1920w" sizes="(min-width:1240px) 1130px, 92vw" width="1920" height="1080" alt="Designboard 2: Luftbild des Campus von Ella1 im Bayerischen Wald mit drei Gebäudemodulen, Energiepark mit Photovoltaik und Wasserstoff, Abwärmeleitung ins Dorf und zu Gewächshäusern sowie Sicherheitsringen aus Hecken und Erdwällen, stark begrünt." loading="lazy" decoding="async">
+</picture>
+</a>
+<figcaption><strong>Board 2 · Standort und Layout</strong>Ella1: Campus, Energiepark, Abwärme und Sicherheitszonen</figcaption>
+</figure></li>
+<li><figure class="dp-board">
+<a href="bilder/board-03-innen-services-1920.jpg" aria-label="Board 3 groß öffnen">
+<picture>
+<source type="image/webp" srcset="bilder/board-03-innen-services-960.webp 960w, bilder/board-03-innen-services-1920.webp 1920w" sizes="(min-width:1240px) 1130px, 92vw">
+<img src="bilder/board-03-innen-services-960.jpg" srcset="bilder/board-03-innen-services-960.jpg 960w, bilder/board-03-innen-services-1920.jpg 1920w" sizes="(min-width:1240px) 1130px, 92vw" width="1920" height="1080" alt="Designboard 3: Colocation-Halle mit Technikern beim Service vor Ort (Remote Hands) und eine Leitwarte mit Blick auf den Wald." loading="lazy" decoding="async">
+</picture>
+</a>
+<figcaption><strong>Board 3 · Colocation und Service vor Ort</strong>Datenhalle und Leitwarte</figcaption>
+</figure></li>
+<li><figure class="dp-board">
+<a href="bilder/board-04-visuelle-identitaet-1920.jpg" aria-label="Board 4 groß öffnen">
+<picture>
+<source type="image/webp" srcset="bilder/board-04-visuelle-identitaet-960.webp 960w, bilder/board-04-visuelle-identitaet-1920.webp 1920w" sizes="(min-width:1240px) 1130px, 92vw">
+<img src="bilder/board-04-visuelle-identitaet-960.jpg" srcset="bilder/board-04-visuelle-identitaet-960.jpg 960w, bilder/board-04-visuelle-identitaet-1920.jpg 1920w" sizes="(min-width:1240px) 1130px, 92vw" width="1920" height="1080" alt="Designboard 4: Materialkanon aus Holz, recyceltem Aluminium, Solarglas, Moos und Granit, Farben und Schriften von TTC Ventures, angewendet auf Website-Kopf, Bauschild und Broschüre." loading="lazy" decoding="async">
+</picture>
+</a>
+<figcaption><strong>Board 4 · Visuelle Identität</strong>Materialien, Farben, Anwendungen</figcaption>
+</figure></li>
+<li><figure class="dp-board">
+<a href="bilder/board-05-multi-site-vision-1920.jpg" aria-label="Board 5 groß öffnen">
+<picture>
+<source type="image/webp" srcset="bilder/board-05-multi-site-vision-960.webp 960w, bilder/board-05-multi-site-vision-1920.webp 1920w" sizes="(min-width:1240px) 1130px, 92vw">
+<img src="bilder/board-05-multi-site-vision-960.jpg" srcset="bilder/board-05-multi-site-vision-960.jpg 960w, bilder/board-05-multi-site-vision-1920.jpg 1920w" sizes="(min-width:1240px) 1130px, 92vw" width="1920" height="1080" alt="Designboard 5: Dasselbe Gebäude als Ella1 im Bayerischen Wald, in der Nordsee-Marsch und an einem Alpensee, erkennbar an Form, Materialien und Lichtfuge." loading="lazy" decoding="async">
+</picture>
+</a>
+<figcaption><strong>Board 5 · Mehrere Standorte</strong>Ella1 und weitere Standorte, ein Wiedererkennungswert</figcaption>
+</figure></li>
+</ul>
+<div class="dp-foot">
+<a class="link" href="ttc-designboards-datenpalaeste.pdf" target="_blank" rel="noopener">Alle Boards als PDF</a>
+<span class="dp-note">Fiktives TTC-Konzept. Visualisierungen und Zahlen sind Annahmen, kein reales Projekt.</span>
+</div>
+</div>
+<dialog class="dp-lightbox" id="dp-lightbox" aria-label="Board in groß"><button type="button" class="dp-close" aria-label="Schließen">×</button><button type="button" class="dp-prev" aria-label="Vorheriges Board">‹</button><button type="button" class="dp-next" aria-label="Nächstes Board">›</button><span class="dp-count" aria-live="polite"></span><img alt=""></dialog>
+</section>
+</main>
+</body>
+</html>
